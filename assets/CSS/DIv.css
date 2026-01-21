@@ -1,0 +1,46 @@
+.fruits{
+    background-color: color-mix(in srgb-linear, red 50%, orange 50%);
+    border: 5px solid rgb(5, 139, 11);
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.car{
+    background-color: rgb(124, 124, 124);
+    border: 5px solid rgb(3, 3, 3);
+    padding: 20px; 
+    margin: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);  
+}
+.fruits, .car, .Apples, #Comp{
+    float: left;
+    overflow: hidden;
+    
+}
+.Apples{
+    color: green;
+    border: 5px solid green;
+    background-color: yellow;
+    padding: 20px;
+    margin: 20px;
+    text-align:center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+h1{
+    color: greenyellow;
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 10pt;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: orangered
+}
+#Comp{
+    border: 5px solid grey;
+    color:grey;
+    overflow: hidden;
+    text-align: center;
+}

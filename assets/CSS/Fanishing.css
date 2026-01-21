@@ -1,0 +1,29 @@
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(64, 248, 64);
+    overflow: hidden;
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    padding: 20px;
+    text-decoration: none;
+    color: rgb(107, 182, 226);
+}
+li a:hover{
+    background-color: rgb(17, 143, 6);
+    
+}
+button{
+    color: aqua;
+    background-color: chocolate;
+    border-radius: 20pc;
+}
+button:hover{
+    color: black;
+    background-color: white;
+}

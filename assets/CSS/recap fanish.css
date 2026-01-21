@@ -1,0 +1,60 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    background-color: rgb(255, 255, 255);
+}
+.header{
+    background-color: wheat;
+    color:black;
+    text-align: center;
+    padding: 10px;
+}
+.Nav{
+    background-color: rgb(231, 175, 70);
+    text-align: center;
+    padding: 10px;
+}
+.Nav a{
+    text-decoration: none;
+    color:black;
+    margin: 0 15px;
+    font-weight: bold;
+}
+.Nav a:hover{
+    text-decoration: underline;
+}
+.welcome{
+    background-color: white;
+    padding: 20px;
+    margin:0;
+    border-radius: 5px;
+    text-align: center;
+}
+.services{
+    background-color: rgb(223, 174, 83);
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+.card{
+    background-color: bisque;
+    padding:14px;
+    margin:10px 0;
+    border-radius: 5px;
+}
+.btn{
+    background-color: rgb(165, 93, 0);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.footer{
+    background-color: rgb(145, 105, 54);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
